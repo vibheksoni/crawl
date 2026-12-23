@@ -109,3 +109,7 @@ MCP:
 - run `python server.py`
 - connect your MCP client to the stdio server
 - use the compact workflow tools documented in [docs/mcp.md](./docs/mcp.md)
+
+## License
+
+MIT, see [LICENSE](LICENSE).
